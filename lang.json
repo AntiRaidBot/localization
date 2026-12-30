@@ -5,14 +5,49 @@
             "aliases": ["ru", "ru-RU", "RU-ru"],
             "label": "Русский",
             "flag": "🇷🇺",
-            "description": "Установить русский язык для бота"
+            "description": "Получать уведомления на русском языке"
         },
         {
             "code": "EN-us",
             "aliases": ["en", "en-US", "EN-us"],
             "label": "English",
             "flag": "🇺🇸",
-            "description": "Set English language for the bot"
+            "description": "Receive notifications in English"
+        },
+        {
+            "code": "PT-br",
+            "aliases": ["pt", "pt-BR", "pt-PT", "PT-br", "PT-pt"],
+            "label": "Português",
+            "flag": "🇧🇷",
+            "description": "Receber notificações em português"
+        },
+        {
+            "code": "DE-de",
+            "aliases": ["de", "de-DE", "DE-de"],
+            "label": "Deutsch",
+            "flag": "🇩🇪",
+            "description": "Benachrichtigungen auf Deutsch erhalten"
+        },
+        {
+            "code": "ES-es",
+            "aliases": ["es", "es-ES", "ES-es"],
+            "label": "Español",
+            "flag": "🇪🇸",
+            "description": "Recibir notificaciones en español"
+        },
+        {
+            "code": "FR-fr",
+            "aliases": ["fr", "fr-FR", "FR-fr"],
+            "label": "Français",
+            "flag": "🇫🇷",
+            "description": "Recevoir les notifications en français"
+        },
+        {
+            "code": "TR-tr",
+            "aliases": ["tr", "tr-TR", "TR-tr"],
+            "label": "Türkçe",
+            "flag": "🇹🇷",
+            "description": "Bildirimleri Türkçe al"
         }
     ]
 }
