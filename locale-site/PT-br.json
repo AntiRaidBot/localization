@@ -1,0 +1,1404 @@
+{
+  "footer": {
+    "logo_alt": "Logo do Anti Raid Bot",
+    "tagline": "Proteção de Servidor",
+    "copyright_desc": "© 2025 - 2026 Anti Raid Bot. Não somos afiliados à Discord Inc.",
+    "nav_title": "Navegação",
+    "add_bot": "Adicionar Bot",
+    "premium": "Premium",
+    "telegram_channel": "Canal do Telegram",
+    "docs": "Documentação",
+    "blog": "Blog",
+    "devs": "Desenvolvedores",
+    "info_title": "Informações",
+    "privacy_policy": "Política de Privacidade",
+    "terms_of_use": "Termos de Uso",
+    "status": "Status",
+    "all_rights_reserved": "© 2025 - 2026 Anti Raid Bot. Todos os direitos reservados"
+  },
+  "header": {
+    "logo_alt": "Logo do Anti Raid Bot"
+  },
+  "preloader": {
+    "alt": "Carregando Anti Raid Bot..."
+  },
+  "nav": {
+    "title": {
+      "blog": "Blog",
+      "first_role": "Direitos de Administrador",
+      "premium": "Assinatura Premium",
+      "dev": "Sobre os Desenvolvedores",
+      "docs": "Documentação",
+      "status": "Status do Serviço",
+      "policy": "Política de Privacidade",
+      "terms": "Termos de Serviço",
+      "premium_terms": "Termos do Premium",
+      "githubsend": "Bot de Envio do GitHub",
+      "antiraidv2": "Anti Raid Bot V2",
+      "home": "Proteção de Servidor",
+      "redirect": "Redirecionamento"
+    },
+    "how_it_works": "Como funciona",
+    "features": "Recursos",
+    "statistics": "Estatísticas",
+    "support": "Suporte",
+    "blog": "Blog",
+    "premium_link": "Premium"
+  },
+  "layout": {
+    "modal": {
+      "title": "Entrar no Servidor de Suporte",
+      "desc": "Para acessar os recursos do site, você precisa estar em nosso servidor de suporte do Discord. Por favor, entre no servidor e clique no botão abaixo.",
+      "join_btn": "Entrar no Servidor do Discord",
+      "not_joined_alert": "Você ainda não entrou no servidor! Por favor, junte-se a nós.",
+      "checking": "Verificando...",
+      "done_btn": "Eu entrei",
+      "logout_btn": "Sair"
+    },
+    "cookie_banner": {
+      "text": "Utilizamos cookies para memorizar sua preferência de idioma e configurações.",
+      "btn": "OK"
+    }
+  },
+  "blog": {
+    "loading_post": "Carregando artigo...",
+    "post_not_found": "Artigo não encontrado",
+    "back_btn": "Voltar para o blog",
+    "blog_breadcrumb": "Blog",
+    "no_date": "Sem data",
+    "title": "Blog",
+    "badge": "Blog do projeto",
+    "subtitle": "Atualizações, análises da proteção de servidores Discord e notas da equipe em formato semelhante a um blog de documentação.",
+    "loading_posts": "Carregando artigos...",
+    "empty": "Ainda não há artigos."
+  },
+  "seo": {
+    "blog": {
+      "title": "Anti Raid Bot Blog | Notícias de Segurança",
+      "desc": "Blog oficial do Anti Raid Bot: novidades, atualizações de segurança para Discord e práticas recomendadas para proteger seu servidor."
+    },
+    "dev": {
+      "title": "Anti Raid Bot Developers | Desenvolvedores",
+      "desc": "Conheça os desenvolvedores do Anti Raid Bot e as tecnologias utilizadas para proteger servidores de Discord contra ataques e invasões.",
+      "keywords": "desenvolvedores do Anti Raid Bot, criadores do bot, equipe AntiRaid"
+    },
+    "docs": {
+      "title": "Anti Raid Bot Docs | Guia de Comandos",
+      "desc": "Guia completo de instalação do Anti Raid Bot. Aprenda a configurar módulos anti-raid, limites de ações e cargos de confiança no Discord.",
+      "keywords": "documentação do Anti Raid Bot, configurando bot anti-raid, comandos de moderação do Discord"
+    },
+    "first_role": {
+      "title": "Anti Raid Bot | Por que Bot Precisa de Admin",
+      "desc": "Saiba por que o Anti Raid Bot necessita de permissões de Administrador para evitar a exclusão de canais, cargos e invasões no Discord.",
+      "keywords": "direitos de administrador bot do discord, segurança do discord, por que o bot precisa de admin"
+    },
+    "githubsend": {
+      "title": "Bot GitHub Send Commit | Notificações de commits no Telegram",
+      "desc": "Receba notificações instantâneas sobre novos commits em qualquer repositório público do GitHub diretamente no Telegram - rápido, gratuito e sem autorização.",
+      "keywords": "bot telegram github, notificações de commit telegram, commits do github no tg"
+    },
+    "notfound": {
+      "title": "404 - Página Não Encontrada | Anti Raid Bot",
+      "desc": "Página não encontrada. Volte para a página principal do Anti Raid Bot."
+    },
+    "policy": {
+      "title": "Anti Raid Bot | Política de Privacidade",
+      "desc": "Política de Privacidade do Anti Raid Bot. Saiba como coletamos e protegemos dados para manter a segurança do seu servidor Discord.",
+      "keywords": "política de privacidade Anti Raid Bot, coleta de dados discord, processamento de dados pessoais"
+    },
+    "premium_terms": {
+      "title": "Anti Raid Bot | Termos de uso para assinatura Premium",
+      "desc": "Regras legais, termos de pagamento, ativação e uso de funções premium (assinatura Premium) do bot de Discord Anti Raid Bot.",
+      "keywords": "pagamento de assinatura premium, reembolso discord, condições premium"
+    },
+    "status": {
+      "title": "Anti Raid Bot Status | Status do Sistema",
+      "desc": "Monitoramento em tempo real do Anti Raid Bot. Estatísticas de servidores protegidos, cobertura de usuários, latência de shards e uptime.",
+      "keywords": "status do Anti Raid Bot, uptime bot discord, ping dos shards, carga do bot"
+    },
+    "terms": {
+      "title": "Anti Raid Bot | Termos de Serviço",
+      "desc": "Termos de Serviço e Contrato de Usuário do Anti Raid Bot. Regras de uso, limitações de responsabilidade e informações legais para Discord.",
+      "keywords": "termos de uso do Anti Raid Bot, contrato do usuário discord"
+    },
+    "antiraidv2": {
+      "title": "Migração para o Anti Raid Bot V2 | Blix Platform",
+      "desc": "Informações sobre a transição para o Anti Raid Bot V2. Todas as configurações são preservadas. O Anti Raid Bot(V2)#0324 substituirá o bot principal.",
+      "keywords": "Anti Raid Bot V2, Blix Platform, transição para V2, bot do discord, bot anti-raid"
+    },
+    "invite": {
+      "title": "Anti Raid Bot | Adicionar ao Discord",
+      "desc": "Convide o Anti Raid Bot para o seu servidor Discord. Proteção definitiva 24/7 contra raids, destruição e spam.",
+      "keywords": "adicionar bot, invite, anti raid bot, bot discord"
+    },
+    "discord": {
+      "title": "Anti Raid Bot | Servidor Discord oficial de suporte",
+      "desc": "Junte-se ao servidor oficial do Discord do Anti Raid Bot. Ajuda na configuração, suporte da comunidade e anúncios.",
+      "keywords": "servidor suporte, servidor discord, anti raid bot support"
+    },
+    "demo": {
+      "title": "Anti Raid Bot | Demonstração interativa",
+      "desc": "Demonstração interativa dos componentes e embeds do Discord do Anti Raid Bot.",
+      "keywords": "demo, componentes discord, anti raid bot demo"
+    }
+  },
+  "dev": {
+    "team_badge": "Equipe",
+    "title_span1": "Sobre o",
+    "title_span2": "desenvolvedor",
+    "subtitle": "A pessoa por trás do desenvolvimento, decisões de produto e sistemas de segurança do Anti Raid Bot.",
+    "developer_badge": "Desenvolvedor",
+    "pavlyska_desc": "O primeiro e único desenvolvedor do Anti Raid Bot. Responsável por todo o processo: ideia, arquitetura, lançamento e suporte.",
+    "project_info_title": "Sobre o Anti Raid Bot",
+    "project_info_p1": "O Anti Raid Bot foi criado em 2025 como resposta a raids e ataques em servidores Discord.",
+    "project_info_p2": "O bot continua evoluindo com novos recursos, fluxos de proteção melhores e interfaces mais claras para donos de servidores.",
+    "stat_started": "Início do projeto",
+    "stat_focus": "Suporte de proteção",
+    "stat_core": "Desenvolvedor principal",
+    "stats_label": "Resumo do projeto",
+    "avatar_alt": "Avatar Discord de Pavlyska",
+    "status_active": "Ativo",
+    "profile_kicker": "Fundador do projeto",
+    "stack_label": "Stack de tecnologia",
+    "highlight_security_title": "Lógica de proteção",
+    "highlight_security_desc": "Limites, usuários confiáveis e respostas a ações perigosas são pensados para reação rápida.",
+    "highlight_speed_title": "Resposta rápida",
+    "highlight_speed_desc": "Eventos do Discord são enviados para um worker separado para que processamento pesado não desacelere o bot.",
+    "highlight_product_title": "Um ecossistema",
+    "highlight_product_desc": "Bot, site, premium e monitoramento são desenvolvidos como um produto para donos de servidores.",
+    "workflow_title": "Como o projeto cresce",
+    "workflow_step_1_title": "Ideia",
+    "workflow_step_1_desc": "Problemas de donos de servidores viram cenários claros de proteção.",
+    "workflow_step_2_title": "Desenvolvimento",
+    "workflow_step_2_desc": "Comandos, eventos e site formam uma ferramenta fácil de entender.",
+    "workflow_step_3_title": "Suporte",
+    "workflow_step_3_desc": "Atualizações focam em estabilidade, velocidade e segurança do servidor.",
+    "contact_eyebrow": "Contato com o desenvolvedor",
+    "contact_title": "Ideias, bugs e sugestões"
+  },
+  "antiraidv2": {
+    "badge": "Transição para V2",
+    "title_span1": "Bot",
+    "title_span2": "Anti Raid Bot(V2)#0324",
+    "description": "É o bot oficial da Blix Platform e contém a mesma funcionalidade que o bot principal, mas devido às restrições do Discord em relação a nós, em breve apenas o Anti Raid Bot V2 substituirá o bot principal, remova o bot antigo do seu servidor.",
+    "settings_notice": "Todas as suas configurações serão salvas e estarão disponíveis em ambos os bots antes que o bot principal seja desativado.",
+    "more_details": "Leia mais detalhes na página /blog/.",
+    "blog_btn": "Ir para o Blog",
+    "invite_btn": "Adicionar bot V2"
+  },
+  "docs": {
+    "sections": {
+      "info": "Informações",
+      "quick_start": "Início rápido",
+      "features": "Possibilidades",
+      "commands": "Comandos do bot",
+      "premium": "Premium",
+      "support": "Servidor",
+      "contact": "Conexão"
+    },
+    "category": {
+      "intro": "Introdução",
+      "commands": "Comandos",
+      "resources": "Recursos"
+    },
+    "yes": "Sim",
+    "no": "Não",
+    "mobile": {
+      "section_lbl": "Capítulo"
+    },
+    "sidebar": {
+      "title": "Documentação"
+    },
+    "info": {
+      "title_span1": "Informações",
+      "title_span2": "principais",
+      "intro_p1": "É uma solução avançada de ponta a ponta para proteger servidores Discord contra raids direcionados, ataques de spam, alterações não autorizadas de canais/cargos e ações maliciosas de administradores comprometidos.",
+      "version_lbl": "Versão 3.2:",
+      "version_desc": "Adicionado suporte para a lista Confiáveis + (membros recebem permissões de nível de proprietário para gerenciar o bot, exceto editar a própria lista Confiáveis +) e um novo comando /reset para redefinir ações e limites de violação do usuário.",
+      "card1": {
+        "title": "Proteção multinível",
+        "desc": "O bot monitora e bloqueia ações destrutivas em milissegundos, revertendo as configurações do servidor."
+      },
+      "card2": {
+        "title": "Resposta instantânea",
+        "desc": "Detecção automática de entrada em massa de bots ou spam com rápida localização da ameaça."
+      }
+    },
+    "quick_start": {
+      "title_span1": "Início",
+      "title_span2": "rápido",
+      "step1": {
+        "title": "Convide o bot para o servidor",
+        "desc": "Adicione o bot ao seu servidor Discord usando o link oficial de autorização. Certifique-se de conceder ao bot os direitos administrativos necessários para proteção total.",
+        "btn": "Convidar bot"
+      },
+      "step2": {
+        "title": "Configure a hierarquia de cargos",
+        "desc": "Vá em Configurações do Servidor → Cargos e mova o cargo do Anti Raid Bot para o topo da lista (acima de todos os administradores e cargos que o bot deve controlar). O bot não conseguirá banir infratores ou restaurar direitos se seu cargo estiver abaixo do deles."
+      },
+      "step3": {
+        "title": "Configuração inicial",
+        "desc": "Use o comando /settings para visualizar as configurações de proteção ativas e o comando /raid action:on para ativar a proteção contra raids em massa. Adicione também seus administradores confiáveis à lista de permissões usando o comando /trusted action:add."
+      }
+    },
+    "features": {
+      "title_span1": "Possibilidades",
+      "title_span2": "básicas",
+      "feat1": {
+        "title": "Proteção contra destruição",
+        "desc": "Previne a exclusão em massa de canais, cargos e webhooks por administradores."
+      },
+      "feat2": {
+        "title": "Proteção de cargos",
+        "desc": "Bloqueia a distribuição ou remoção não autorizada de cargos de contas críticas."
+      },
+      "feat3": {
+        "title": "Listas negras",
+        "desc": "Remoção automática de cargos perigosos e bloqueio de sua atribuição aos participantes."
+      },
+      "feat4": {
+        "title": "Congelamento do servidor",
+        "desc": "Parada de emergência de qualquer atividade, impedindo o envio de mensagens em todos os canais do servidor."
+      },
+      "feat5": {
+        "title": "Bloqueio global",
+        "desc": "Capacidade de sincronizar o banco de dados de banimentos entre vários servidores (GBan)."
+      },
+      "feat6": {
+        "title": "Velocidade ideal",
+        "desc": "O motor Python multithread garante que a proteção seja acionada em milissegundos."
+      }
+    },
+    "commands": {
+      "title_span1": "Comandos",
+      "title_span2": "do bot",
+      "warning": "Para que a maioria dos comandos funcione, o bot requer direitos de Administrador e a configuração correta da hierarquia de cargos no Discord.",
+      "antiremove_role": {
+        "desc": "Configuração da proteção dos participantes contra alterações de cargos. Abre o painel de controle interativo.",
+        "badge": "v2.0",
+        "details": {
+          "0": "Você pode proteger até 15 usuários (incluindo bots e o proprietário do servidor).",
+          "1": "Quaisquer tentativas de alterar os cargos do usuário protegido serão revertidas automaticamente.",
+          "2": "Disponível para o proprietário do servidor e pessoas autorizadas."
+        }
+      },
+      "raid": {
+        "desc": "Ativar ou desativar o modo de proteção anti-raid (bloqueio automático de spammers, banimento automático por logins em massa).",
+        "badge": "Recomendado",
+        "details": {
+          "0": "Requer direitos do bot para gerenciar cargos, canais e visualizar o registro de auditoria.",
+          "1": "O cargo do bot na hierarquia do Discord deve estar acima dos cargos dos participantes moderados.",
+          "2": "Disponível para o proprietário do servidor e pessoas autorizadas."
+        },
+        "params": {
+          "0": {
+            "type": "Selecionar (Ativar/Desativar)",
+            "desc": "Ativar ou desativar a proteção."
+          }
+        }
+      },
+      "bot_verify": {
+        "desc": "Ativar ou desativar a verificação automática de novos bots no servidor. Bloqueia a adição de bots não autorizados.",
+        "badge": "v2.1",
+        "details": {
+          "0": "Quando a verificação está ativada, todos os novos bots sem uma caixa de seleção de verificação serão expulsos automaticamente.",
+          "1": "Requer direitos do bot para expulsar participantes e gerenciar cargos.",
+          "2": "Disponível para o proprietário do servidor e Trusted +."
+        },
+        "params": {
+          "0": {
+            "type": "Selecionar (Ativar/Desativar)",
+            "desc": "Ativar ou desativar a verificação. Se não for especificado, abre um painel interativo."
+          }
+        }
+      },
+      "status": {
+        "desc": "Verificar o status atual da proteção contra raids, configuração de limites e status dos módulos.",
+        "details": {
+          "0": "Mostra o status detalhado dos sistemas de proteção ativados e a integridade geral do servidor.",
+          "1": "Disponível para o proprietário do servidor e pessoas autorizadas."
+        }
+      },
+      "limits": {
+        "desc": "Configuração de limites diários para ações com cargos e canais para proteger contra a destruição do servidor.",
+        "details": {
+          "0": "Abre uma janela popup (modal) para inserir o número máximo de ações permitidas por dia.",
+          "1": "Ajuda a evitar que administradores comprometidos destruam o servidor.",
+          "2": "Disponível para o proprietário do servidor e Trusted +."
+        }
+      },
+      "trusted": {
+        "desc": "Gerenciar listas de pessoas confiáveis do servidor. Permite configurar as listas Confiáveis e Confiáveis +.",
+        "details": {
+          "0": "Abre um menu interativo com as listas de pessoas confiáveis.",
+          "1": "Membros da lista Confiáveis + recebem permissões completas de proprietário para gerenciar o bot, com exceção de alterar a própria lista Confiáveis +.",
+          "2": "O gerenciamento da lista de confiáveis comuns está disponível para o proprietário e Confiáveis +. O gerenciamento de Confiáveis + está disponível apenas para o proprietário do servidor."
+        }
+      },
+      "role_blacklist": {
+        "desc": "Gerenciamento de lista negra de cargos. Qualquer cargo desta lista será removido automaticamente dos participantes após atribuição.",
+        "details": {
+          "0": "Abre um painel interativo para adicionar/remover cargos e visualizar a lista.",
+          "1": "Útil para bloquear a atribuição de direitos administrativos ou cargos ocultos.",
+          "2": "Disponível para o proprietário do servidor e pessoas autorizadas."
+        }
+      },
+      "permstop": {
+        "desc": "Configure a proteção contra permissões perigosas em cargos. Abre um painel interativo para escolher quais permissões o bot deve reverter automaticamente.",
+        "badge": "Anti-crash",
+        "details": {
+          "0": "Protege permissões selecionadas de cargos: Administrador, gerenciamento de cargos, canais, servidor, webhooks, emojis/stickers, banimentos, expulsões, timeouts e acesso ao registro de auditoria.",
+          "1": "Se um membro não confiável alterar uma permissão protegida em um cargo, o bot restaura as permissões anteriores usando o registro de auditoria.",
+          "2": "O proprietário do servidor e usuários confiáveis são ignorados por esta proteção.",
+          "3": "Após 4 violações em uma hora, o bot remove os cargos do infrator; se o infrator for um bot, ele o expulsa.",
+          "4": "Requer que o bot tenha permissões de Gerenciar Cargos, Enviar Mensagens, Incorporar Links e Ver Registro de Auditoria; o cargo do bot deve estar acima dos cargos gerenciados."
+        }
+      },
+      "settings": {
+        "desc": "Mostra as configurações de segurança detalhadas atuais, restrições de ação e configuração geral do bot.",
+        "details": {
+          "0": "Abre o painel de configurações do servidor.",
+          "1": "Disponível para o proprietário do servidor e Trusted +."
+        }
+      },
+      "reset": {
+        "desc": "Redefine ações e limites de violação para um usuário.",
+        "badge": "v3.2",
+        "details": {
+          "0": "Redefine instantaneamente o contador de ações e violações de um usuário.",
+          "1": "Permite devolver cargos a um usuário se ele excedeu acidentalmente os limites.",
+          "2": "Disponível para o proprietário do servidor e usuários confiáveis."
+        },
+        "params": {
+          "0": {
+            "type": "Usuário",
+            "desc": "O membro do servidor para quem redefinir os limites."
+          }
+        }
+      },
+      "language": {
+        "desc": "Alterar o idioma da interface do bot no servidor. Abre um menu interativo com uma seleção de idiomas disponíveis.",
+        "details": {
+          "0": "Permite alterar o idioma das mensagens do bot (por exemplo, para russo ou inglês).",
+          "1": "A configuração se aplica a todas as mensagens do bot no servidor atual.",
+          "2": "Disponível para o proprietário do servidor e pessoas autorizadas."
+        }
+      },
+      "role_clear": {
+        "desc": "Remoção em massa do cargo especificado para todos os participantes do servidor.",
+        "details": {
+          "0": "Você não pode limpar o cargo @everyone ou cargos gerenciados por outras integrações ou bots.",
+          "1": "O bot deve ter a permissão de gerenciar cargos e seu cargo deve ser superior ao que está sendo limpo.",
+          "2": "Solicita confirmação de uma ação usando botões interativos.",
+          "3": "Disponível para o proprietário do servidor e Trusted +."
+        },
+        "params": {
+          "0": {
+            "type": "Cargo",
+            "desc": "O cargo que precisa ser removido de todos os participantes."
+          }
+        }
+      },
+      "aban": {
+        "desc": "Remoção de emergência de todos os cargos do infrator seguido de banimento do servidor.",
+        "badge": "Emergência",
+        "details": {
+          "0": "Remove todos os cargos antes de banir para evitar burlar restrições.",
+          "1": "Disponível para o proprietário do servidor e cargos listados como permitidos via /aban_menu."
+        },
+        "params": {
+          "0": {
+            "type": "Participante",
+            "desc": "Um intruso no servidor que precisa ser banido."
+          }
+        }
+      },
+      "aban_menu": {
+        "desc": "Menu interativo para configurar cargos cujos membros têm permissão para usar o banimento de emergência (/aban).",
+        "details": {
+          "0": "Permite delegar o uso do /aban aos moderadores sem dar a eles direitos às configurações do bot.",
+          "1": "Disponível para o proprietário do servidor e pessoas autorizadas."
+        }
+      },
+      "amnesty": {
+        "desc": "Anistia total do servidor - desbloqueio de todos os membros do servidor banidos anteriormente.",
+        "details": {
+          "0": "Requer que o bot tenha a permissão de banir participantes.",
+          "1": "Abre um menu interativo de confirmação.",
+          "2": "Disponível para o proprietário do servidor e Trusted +."
+        }
+      },
+      "freeze_mode": {
+        "desc": "Congelamento de emergência do servidor. Bloqueia completamente a criação de canais, cargos, webhooks e convites.",
+        "details": {
+          "0": "Alterna o modo de congelamento (ativado/desativado). Todas as ações não autorizadas são revertidas automaticamente.",
+          "1": "Requer direitos de Administrador para o bot.",
+          "2": "Disponível para o proprietário do servidor e pessoas autorizadas em servidores Premium."
+        }
+      },
+      "permcopy": {
+        "desc": "Copiar rapidamente permissões de acesso e sobreposições de configurações de cargos de um canal para outro.",
+        "details": {
+          "0": "Sobrescreve todas as permissões no canal de destino com as permissões do canal de origem.",
+          "1": "O bot deve ter a permissão de gerenciar canais e permissões no canal de destino.",
+          "2": "Disponível para o proprietário do servidor e pessoas autorizadas."
+        },
+        "params": {
+          "0": {
+            "type": "Canal",
+            "desc": "Canal de texto de origem das permissões."
+          },
+          "1": {
+            "type": "Canal",
+            "desc": "Canal de texto de destino."
+          }
+        }
+      },
+      "creact": {
+        "desc": "Ativar ou desativar o modo de exclusão de mensagens com base na reação especificada.",
+        "details": {
+          "0": "Exclui mensagens que receberam a reação especificada de usuários com cargos permitidos.",
+          "1": "Não exclui mensagens do proprietário do servidor e de pessoas confiáveis.",
+          "2": "Não funciona para mensagens com mais de 14 dias (limitação da API do Discord).",
+          "3": "Disponível para o proprietário do servidor e pessoas autorizadas."
+        },
+        "params": {
+          "0": {
+            "type": "Selecionar (Ativar/Desativar)",
+            "desc": "Ativar ou desativar o modo."
+          },
+          "1": {
+            "type": "Texto (emoji)",
+            "desc": "O emoji ao qual o bot responderá. Emojis padrão e personalizados deste servidor são aceitáveis."
+          }
+        }
+      },
+      "creact_menu": {
+        "desc": "Menu interativo para configurar uma lista de cargos cujos membros podem usar reações para excluir mensagens.",
+        "details": {
+          "0": "Permite determinar quais moderadores ou usuários podem limpar o chat com uma reação.",
+          "1": "Disponível para o proprietário do servidor e pessoas autorizadas."
+        }
+      },
+      "gsync": {
+        "desc": "Configurar a sincronização de banimentos globais (GBan) e vincular o servidor atual à rede.",
+        "details": {
+          "0": "Abre o menu de gerenciamento de servidores vinculados.",
+          "1": "Disponível para o proprietário do servidor e Trusted +."
+        }
+      },
+      "gban_menu": {
+        "desc": "Menu interativo para definir cargos autorizados a emitir banimentos globais (/gban) e desbanimentos (/gunban).",
+        "details": {
+          "0": "Permite dar aos moderadores acesso a banimentos globais em sua rede.",
+          "1": "Requer vinculação prévia do servidor via /gsync.",
+          "2": "Disponível para o proprietário do servidor e pessoas autorizadas."
+        }
+      },
+      "gban": {
+        "desc": "Bloqueio global de um invasor em todos os servidores vinculados da sua rede de sincronização.",
+        "details": {
+          "0": "Envia banimentos automaticamente para todos os servidores vinculados pelo proprietário à rede.",
+          "1": "Você não pode bloquear a si mesmo ou ao proprietário do servidor.",
+          "2": "Disponível para o proprietário do servidor e cargos adicionados à lista via /gban_menu."
+        },
+        "params": {
+          "0": {
+            "type": "Usuário",
+            "desc": "Usuário para banimento global."
+          },
+          "1": {
+            "type": "Número (0-7)",
+            "desc": "O número de dias para excluir as mensagens do infrator. Padrão: 7."
+          },
+          "2": {
+            "type": "Texto",
+            "desc": "Motivo do banimento global. Padrão: Não especificado."
+          }
+        }
+      },
+      "gunban": {
+        "desc": "Desbloqueio global do usuário em todos os servidores vinculados em sua rede.",
+        "details": {
+          "0": "Remove o banimento em todos os servidores da sua rede.",
+          "1": "Você não pode desbanir um usuário se o banimento foi emitido por outra rede de servidores.",
+          "2": "Disponível para o proprietário do servidor e cargos adicionados à lista via /gban_menu."
+        },
+        "params": {
+          "0": {
+            "type": "Usuário",
+            "desc": "Usuário para remover o banimento."
+          },
+          "1": {
+            "type": "Texto",
+            "desc": "Motivo do desbloqueio. Padrão: Não especificado."
+          }
+        }
+      },
+      "grole_copy": {
+        "desc": "Cópia rápida de um cargo com todas as configurações e direitos para todos os servidores vinculados na rede.",
+        "details": {
+          "0": "Cria um cargo com cor, direitos e configurações semelhantes em todos os outros servidores da rede.",
+          "1": "Ajuda a sincronizar rapidamente os níveis de acesso dos moderadores em todos os servidores.",
+          "2": "Você não pode copiar @everyone ou cargos de integração.",
+          "3": "Disponível para o proprietário do servidor e Trusted +."
+        },
+        "params": {
+          "0": {
+            "type": "Cargo",
+            "desc": "O cargo a ser clonado."
+          }
+        }
+      },
+      "custom": {
+        "desc": "Menu interativo para personalizar a aparência do bot no seu servidor (avatar, nome, status).",
+        "details": {
+          "0": "Abre um menu para alterar o avatar, banner e nome do bot.",
+          "1": "Disponível para o proprietário do servidor e Trusted + em servidores com uma assinatura premium ativa."
+        }
+      }
+    },
+    "filter": {
+      "all": "Todos",
+      "protection": "Proteção",
+      "moderation": "Moderação",
+      "gban": "Global",
+      "premium": "Premium"
+    },
+    "search_placeholder": "Pesquise por um comando...",
+    "premium_badge": "Premium",
+    "collapse": "Recolher",
+    "more": "Mais detalhes",
+    "table": {
+      "parameter": "Parâmetro",
+      "type": "Tipo",
+      "required": "Obrigatório",
+      "description": "Descrição"
+    },
+    "example_prefix": "Exemplo:",
+    "copied": "Copiado!",
+    "copy": "Copiar",
+    "no_commands_found": "Nenhum comando encontrado. Tente alterar seus parâmetros de pesquisa.",
+    "subscription": {
+      "desc1": "A assinatura é emitida para sua conta e é distribuída automaticamente para todos os servidores Discord onde você é o proprietário.",
+      "desc2": "Ao comprar pelo Patreon, a ativação é instantânea (Patreon suporta pagamento com cartões estrangeiros). Pagamento via CloudTips e FunPay com emissão manual em até 24 horas também está disponível.",
+      "all_methods": "Todos os métodos de pagamento",
+      "perks_title": "Benefícios da assinatura Premium:",
+      "perks": {
+        "freeze_mode": "Bloqueio de alterações no servidor via /freeze_mode",
+        "custom_bot": "Personalização do avatar e banner do bot em um servidor separado via /custom",
+        "limits": "Limites de lista duplicados: até 10 cargos (em vez de 5) em /role_blacklist, /aban_menu, /gban_menu e /creact_menu",
+        "channels": "3 canais dedicados e cargo pessoal no servidor de suporte",
+        "badge": "Ícone Premium exclusivo ao lado do seu apelido em /profile"
+      },
+      "patreon_buy": "Comprar no Patreon"
+    },
+    "support": {
+      "desc": "Está tendo problemas para configurar seu bot? Nosso servidor oficial de suporte no Discord está pronto para ajudar 24/7. Entre para acompanhar as atualizações.",
+      "btn": "Entrar no servidor",
+      "waiting_title": "O que espera por você no servidor:",
+      "waiting": {
+        "p1": "Consultas com a equipe de desenvolvimento",
+        "p2": "Anúncios de atualizações e correções de bugs",
+        "p3": "Comunicação com outros administradores"
+      }
+    },
+    "contact": {
+      "title_span2": "conosco",
+      "desc": "Formas adicionais de entrar em contato com nossa equipe:",
+      "appeal_title": "Solicitações de suporte:",
+      "appeal_desc": "Por favor, se ocorrerem erros, anexe capturas de tela, arquivos de log de erros, o ID do seu servidor e descreva detalhadamente as ações que antecederam a falha. Isso nos ajudará a resolver seu problema muito mais rápido."
+    }
+  },
+  "premium": {
+    "title_span2": "assinatura",
+    "price": "2.5$",
+    "price_global": "2.5$",
+    "per_month": "/mês",
+    "region_modal": {
+      "title": "Selecione sua região",
+      "subtitle": "Os métodos de pagamento e preços dependem da sua localização",
+      "ru_title": "Residente da Rússia e Bielorrússia",
+      "ru_desc": "Preço 50₽/mês • Pagamento via SBP (Pally), CloudTips e FunPay",
+      "global_title": "Residente da UE e outros países",
+      "global_desc": "Preço 2.5$/mês • Pagamento via Patreon e FunPay",
+      "select_btn": "Selecionar"
+    },
+    "region_switcher": {
+      "title": "Escolheu a região errada?",
+      "change_btn": "Alterar região",
+      "current_ru": "Região: RU e BY (50₽/mês)",
+      "current_global": "Região: UE e outros países (2.5$/mês)"
+    },
+    "modal": {
+      "guild_check": {
+        "create_error": "Falha ao criar uma fatura para pagamento.",
+        "network_error": "Erro de rede. Por favor, tente novamente.",
+        "checking": "Verificando se estamos no servidor...",
+        "warning": "Você deve estar conectado ao nosso servidor de suporte do Discord antes de comprar o premium para que o bot possa lhe atribuir um cargo.",
+        "join_btn": "Entrar no servidor do Discord",
+        "check_again": "Entrei, verificar novamente",
+        "success": "Verificação concluída com sucesso! Você está no nosso servidor do Discord.",
+        "plan": "Tarifa",
+        "to_pay": "A pagar",
+        "back": "Voltar",
+        "redirecting": "Criando fatura para pagamento...",
+        "pay_btn": "Pagar {amount}₽",
+        "wait": "Por favor, aguarde enquanto redirecionamos você para a página de pagamento."
+      },
+      "title": "Pagamento de assinatura Premium",
+      "auth": {
+        "desc": "Para emitir a assinatura automaticamente, você deve fazer login usando sua conta do Discord.",
+        "btn": "Entrar via Discord"
+      },
+      "duration": {
+        "desc": "Selecione o período de assinatura desejado. Cada mês adiciona 30 dias de premium (os prazos para compras repetidas são cumulativos):",
+        "1m": "1 mês",
+        "sbp_only": "Apenas SBP",
+        "3m": "3 meses",
+        "6m": "6 meses",
+        "popular": "Popular",
+        "12m": "12 meses",
+        "value": "Mais vantajoso",
+        "sbp_crypto": "SBP, Criptomoeda",
+        "btn": "Continuar"
+      }
+    },
+    "seo": {
+      "title": "Anti Raid Bot Premium | Segurança para Discord",
+      "desc": "Segurança máxima para seu Discord com Premium: /freeze_mode, personalização /custom, limites duplicados e suporte prioritário 24/7.",
+      "keywords": "Anti Raid Bot Premium, proteção premium discord, bot personalizado discord, proteção contra vazamentos"
+    },
+    "badge": "Recursos Avançados",
+    "title_span1": "Premium",
+    "subtitle": "Opções avançadas de segurança para seus servidores Discord",
+    "unlimited_servers": "Para um número ilimitado de servidores",
+    "includes_title": "O que está incluído na assinatura",
+    "perks": {
+      "restore_roles": "Restauração de cargos pós-raid em 1 clique",
+      "limit_roles": "Limite estendido no número de cargos",
+      "support_channels": "3 canais dedicados no servidor de suporte",
+      "custom_role": "Cargo Pessoal exclusivo no Discord",
+      "freeze_mode": "Comando /freeze_mode - proteção adicional contra raids",
+      "custom_bot": "Comando /custom - avatar e banner personalizados do bot no seu servidor",
+      "profile_emoji": "Um emoji exclusivo ao lado do apelido em /profile",
+      "limit_aban": "Limite aumentado em /aban_menu",
+      "limit_blacklist": "Limite aumentado em /role_blacklist",
+      "limit_gban": "Limite aumentado em /gban_menu",
+      "limit_creact": "Limite aumentado em /creact_menu"
+    },
+    "sbp_btn": "Pagar via SBP / Cartão",
+    "cloudtips_btn": "Pagar via CloudTips",
+    "funpay_btn": "Comprar pelo FunPay",
+    "comparison": {
+      "badge": "Escolha um plano",
+      "title": "Comparação de Planos",
+      "subtitle": "Descubra por que milhares de donos de servidores escolhem o AntiRaidBot Premium para máxima segurança",
+      "col_feature": "Recursos",
+      "col_free": "Grátis",
+      "col_premium": "Premium",
+      "free_badge": "Básico",
+      "premium_badge": "Proteção Máxima",
+      "cat_security": "Proteção e Segurança",
+      "cat_limits": "Limites de Módulos e Slots",
+      "cat_custom": "Personalização e Discord",
+      "feat_antiraid": "Proteção Anti-Raid de Canais e Cargos",
+      "feat_antiraid_desc": "Monitora exclusão de canais, cargos e ações de administradores",
+      "feat_interception": "Interceptação e Remoção Imediata de Permissões",
+      "feat_interception_desc": "Remove permissões e cargos automaticamente ao exceder limites",
+      "feat_freeze": "Comando /freeze_mode (Bloqueio do Servidor)",
+      "feat_freeze_desc": "Bloqueia instantaneamente todos os canais durante um ataque",
+      "feat_restore": "Restauração de cargos pós-raid",
+      "feat_restore_desc": "Restauração instantânea de todos os cargos removidos via botão na notificação (24h)",
+      "feat_priority": "Prioridade de Processamento de Eventos",
+      "feat_priority_desc": "Execução ultra-rápida por workers dedicados em segundo plano",
+      "feat_roleblack": "Lista Negra de Cargos (/role_blacklist)",
+      "feat_roleblack_desc": "Número máximo de cargos na lista negra",
+      "feat_aban": "Regras de Auto-Ban (/aban_menu)",
+      "feat_aban_desc": "Número máximo de cargos configurados para banimento automático",
+      "feat_gban": "Rede Global de Banimentos (/gban_menu)",
+      "feat_gban_desc": "Sincronização de banimentos entre múltiplos servidores",
+      "feat_creact": "Cargos por Reação (/creact_menu)",
+      "feat_creact_desc": "Número máximo de configurações de cargos por reação",
+      "feat_custom": "Personalização do Perfil do Bot (/custom)",
+      "feat_custom_desc": "Defina avatar e banner personalizados do bot em seu servidor",
+      "feat_badge": "Emblema de Boost no /profile",
+      "feat_badge_desc": "Emoji exclusivo de boost exibido ao lado do seu nome",
+      "feat_support_role": "Cargo exclusivo no servidor de suporte",
+      "feat_support_role_desc": "Cargo pessoal na comunidade oficial do AntiRaidBot",
+      "val_included": "Incluído",
+      "val_priority_high": "Prioritário 24/7",
+      "val_standard": "Padrão",
+      "val_5_roles": "Até 5 cargos",
+      "val_10_roles": "Até 10 cargos (2x)",
+      "val_basic": "Básico",
+      "val_extended": "Expandido",
+      "val_unlimited": "Ilimitado",
+      "val_no": "Não",
+      "val_yes": "Sim",
+      "cta_title": "Pronto para proteger seu servidor Discord a 100%?",
+      "cta_btn": "Obter Premium"
+    },
+    "footer_warning": "Ao comprar pelo Patreon, a entrega é automática (Patreon aceita cartões internacionais). Não há reembolsos. AntiRaidBot Premium é distribuído sob os",
+    "footer_warning_ru": "Ao comprar pelo Pally.info, a entrega é automática via SBP. Não há reembolsos. AntiRaidBot Premium é distribuído sob os",
+    "footer_warning_global": "Ao comprar pelo Patreon, a entrega é automática (Patreon aceita cartões internacionais). Não há reembolsos. AntiRaidBot Premium é distribuído sob os",
+    "terms_link": "Termos de uso da assinatura premium",
+    "success_modal": {
+      "title": "Pagamento concluído com sucesso!",
+      "desc": "Obrigado por apoiar nosso projeto!",
+      "warning": "A assinatura premium será emitida automaticamente para sua conta em até 30 seconds. Por favor, permaneça em nosso servidor de suporte para que o bot possa emitir automaticamente seu cargo premium.",
+      "btn": "Excelente"
+    },
+    "faq": {
+      "pally_title": "Perguntas Frequentes (Pally.info)",
+      "pally": {
+        "q1": "Como funciona a entrega automática?",
+        "a1": "Você clica no botão “Pagar via SBP / Cartão”, seleciona o período de assinatura desejado, faz login via Discord (se ainda não estiver conectado) e prossegue para o pagamento. Vincularemos automaticamente a transação ao seu ID do Discord e o premium será ativado automaticamente em até 30 segundos.",
+        "q2": "Quais métodos de pagamento estão disponíveis?",
+        "a2": "Para as tarifas de 1, 3 e 6 meses, o pagamento está disponível exclusivamente através do Sistema de Pagamento Rápido (SBP). Para a tarifa de 12 meses (ano), o pagamento via SBP e criptomoeda está disponível. Pagamento direto por cartões bancários não está disponível.",
+        "q3": "Os prazos de assinatura são cumulativos?",
+        "a3": "Sim! Se você comprar 1 mês de assinatura e depois mais 1 mês (or escolher um plano de 3/6/12 meses), o novo período pago será adicionado automaticamente ao seu período premium atual. A assinatura antiga não expira ou é redefinida.",
+        "q4": "O que fazer se o cargo não foi atribuído automaticamente?",
+        "a4": "Às vezes, o processamento pelo sistema de pagamento pode atrasar alguns minutos. Se após 2-3 minutos o status premium não tiver sido ativado, entre em contato com o canal de suporte em nosso servidor do Discord e resolveremos o problema manualmente de imediato.",
+        "q5": "Como posso saber quanto tempo resta até o fim da minha assinatura?",
+        "a5": "No comando /status você pode encontrar quanto tempo resta para sua assinatura expirar."
+      },
+      "cloudtips_title": "Perguntas Frequentes (CloudTips)",
+      "cloudtips": {
+        "q1": "Como o pagamento é processado?",
+        "a1": "Você paga um mínimo de 50 rublos e também indica seu ID. Em até 3 horas emitiremos uma assinatura premium com um cargo para o período especificado.",
+        "q2": "Como posso cancelar minha assinatura?",
+        "a2": "Escreva para o suporte do CloudTips ou aguarde o final do período pago.",
+        "q3": "Como obter o premium?",
+        "a3": "Após o pagamento, escreva para nós no Discord indicando seu ID e a hora do pagamento.",
+        "q4": "Como posso saber quanto tempo resta até o fim da minha assinatura?",
+        "a4": "No comando /status você pode encontrar quanto tempo resta para sua assinatura expirar."
+      },
+      "funpay_title": "Perguntas frequentes (FunPay)",
+      "funpay": {
+        "q1": "Como comprar pelo FunPay?",
+        "a1": "Vá para o nosso perfil do FunPay, selecione o produto \"",
+        "q2": "É seguro comprar no FunPay?",
+        "a2": "Sim, o FunPay garante a segurança da transação. O pagamento é congelado até que o pedido seja confirmado.",
+        "q3": "Quanto tempo leva para o premium ser ativado?",
+        "a3": "Normalmente em até 24 horas após a confirmação do pagamento.",
+        "q4": "Como posso saber quanto tempo resta até o fim da minha assinatura?",
+        "a4": "No comando /status você pode encontrar quanto tempo resta para sua assinatura expirar."
+      },
+      "patreon_title": "Perguntas Frequentes (Patreon)",
+      "patreon": {
+        "q1": "Como comprar uma assinatura premium?",
+        "a1_p1": "Para comprar uma assinatura premium, vá para",
+        "a1_p2": "e assine. O status Premium é ativado automaticamente após o pagamento. Este método de pagamento aceita cartões bancários internacionais.",
+        "q2": "Quantos servidores a assinatura cobre?",
+        "a2": "A assinatura premium é válida para um número ilimitado de servidores onde você possui direitos de proprietário.",
+        "q3": "Como posso cancelar minha assinatura?",
+        "a3": "Para cancelar sua assinatura, vá para as configurações de assinatura na plataforma. O status Premium permanecerá ativo até o final do período pago.",
+        "q4": "E se eu tiver problemas?",
+        "a4": "Você pode pedir ajuda em nosso servidor do Discord nos canais de suporte premium dedicados.",
+        "q5": "Como posso saber quanto tempo resta até o fim da minha assinatura?",
+        "a5_p1": "Você pode descobrir isso em sua conta pessoal no Patreon na seção de assinaturas ativas."
+      }
+    },
+    "patreon_btn": "Assinar no Patreon"
+  },
+  "home": {
+    "help": {
+      "title_span2": "suporte",
+      "badge": "Ajuda",
+      "title_span1": "Servidor de",
+      "subtitle": "Obtenha ajuda, tire dúvidas e sugira novos recursos",
+      "widget_title": "COMUNIDADE ANTIRAID",
+      "widget_desc": "Servidor oficial de suporte onde você pode obter ajuda, relatar problemas e discutir novos recursos do bot.",
+      "join": "Entrar"
+    },
+    "seo": {
+      "title": "Anti Raid Bot | Proteção de Servidores Discord",
+      "desc": "Anti Raid Bot protege seu servidor Discord contra raids, crashes, nukes e moderadores maliciosos. Proteção 24/7 e configuração rápida.",
+      "keywords": "Anti Raid Bot, AntiRaidBot, bot do Discord, bot anti-raid, bot anti-crash, bot anti-drain, proteção de servidor Discord, proteção de servidor discord, proteção contra raids Discord, proteção contra destruição Discord, proteção contra vazamentos Discord, moderação do Discord, segurança do Discord, bot para servidor Discord, bot de proteção Discord, bot anti nuke Discord"
+    },
+    "hero": {
+      "badge": "Online",
+      "title_span1": "Proteção de servidores",
+      "title_span2": "do futuro",
+      "desc": "O Anti Raid Bot é um bot confiável para proteger servidores Discord contra destruição, vazamentos e ações de moderadores maliciosos. Evita a exclusão de canais, cargos e outras alterações destrutivas. Proteção completa em 1 minuto.",
+      "add_bot": "Adicionar bot",
+      "learn_more": "Mais detalhes",
+      "docs": "Documentation",
+      "premium": "Premium",
+      "servers_count": "Usado em {count} servidores"
+    },
+    "top_servers": {
+      "badge": "Confiança",
+      "title_span1": "Confiado pelos",
+      "title_span2": "seus servidores favoritos!",
+      "subtitle": "As maiores comunidades do Discord protegidas pelo AntiRaidBot",
+      "members": "membros"
+    },
+    "how_it_works": {
+      "badge": "Processo de configuração",
+      "title_span1": "Como",
+      "title_span2": "funciona",
+      "subtitle": "Um sistema simples e eficaz para proteger seu servidor Discord",
+      "install": {
+        "title": "Instalação",
+        "p1": "Adicione o bot ao servidor com direitos de administrador",
+        "p2": "O processo leva menos de um minuto",
+        "p3": "O bot ativa automaticamente a proteção básica"
+      },
+      "settings": {
+        "title": "Configurações",
+        "p1": "Digite o comando /settings",
+        "p2": "Defina um limite para atividades suspeitas",
+        "p3": "Especifique pessoas autorizadas"
+      },
+      "protection": {
+        "title": "Proteção",
+        "p1": "O bot monitora ações em tempo real",
+        "p2": "Remove cargos quando há violações",
+        "p3": "Envia notificações ao proprietário"
+      },
+      "guide": {
+        "title": "Guia Detalhado",
+        "step1_title": "Adicionando o bot",
+        "step1_desc": "Clique no botão \"Adicionar bot\" acima, selecione seu servidor e confirme as permissões de administrador.",
+        "step2_title": "Configurando regras",
+        "step2_desc": "Use o comando /settings para configurar.",
+        "step3_title": "Configurando a resposta",
+        "step3_desc": "Defina um limite de ação no qual uma pessoa será bloqueada.",
+        "step4_title": "Configurações adicionais",
+        "step4_desc": "Configure uma lista de permissões de administradores confiáveis."
+      }
+    },
+    "features": {
+      "badge": "Possibilidades",
+      "title_span1": "Funções",
+      "title_span2": "básicas",
+      "subtitle": "Ferramentas poderosas para proteger seu servidor Discord contra abusos",
+      "feat1": {
+        "title": "Monitoramento de ações",
+        "desc": "Registra todas as ações perigosas de administradores: exclusão de canais, cargos."
+      },
+      "feat2": {
+        "title": "Notificações inteligentes",
+        "desc": "Notificações instantâneas em mensagens diretas ao proprietário."
+      },
+      "feat3": {
+        "title": "Proteção contra administradores",
+        "desc": "Proteção contra administradores com acesso total, independentemente do cargo."
+      },
+      "feat4": {
+        "title": "Menu conveniente",
+        "desc": "Configuração fácil com apenas 1 comando."
+      },
+      "feat5": {
+        "title": "Otimização de nível",
+        "desc": "Usamos tecnologias avançadas para manter a produtividade."
+      },
+      "feat6": {
+        "title": "Suporte rápido",
+        "desc": "Respondemos em nosso servidor do Discord quase 24 horas por dia."
+      }
+    },
+    "instant": {
+      "title_span1": "Proteção",
+      "title_span2": "imediata",
+      "subtitle": "Todas as funções estão disponíveis imediatamente após a instalação do bot",
+      "cap1": "Receba notificações em tempo real em Mensagens Diretas",
+      "cap1_alt": "Notificação por mensagem direta",
+      "cap2": "Crie redes de servidores para gerenciamento!",
+      "cap2_alt": "Rede de gerenciamento de servidores",
+      "cap3": "Configure uma lista negra de cargos para proteger cargos importantes de atribuições indevidas!",
+      "cap3_alt": "Lista negra de cargos",
+      "feat1": {
+        "title": "Receba notificações em tempo real nas Mensagens Diretas!",
+        "desc": "Receba notificações sobre ações bloqueadas no exato momento em que ocorrem."
+      },
+      "feat2": {
+        "title": "Crie redes de servidores para gerenciamento unificado!",
+        "desc": "Bloqueie usuários em até 20 servidores simultaneamente com um único comando."
+      },
+      "feat3": {
+        "title": "Configure a lista negra de cargos para proteger cargos críticos!",
+        "desc": "O bot removerá automaticamente os cargos proibidos quando atribuídos, independentemente das permissões do usuário."
+      }
+    },
+    "stats": {
+      "badge": "Escala",
+      "title_span1": "Estatísticas",
+      "title_span2": "do bot",
+      "subtitle": "Estatísticas sobre o funcionamento do AntiRaidBot",
+      "servers": "servidores",
+      "users": "usuários",
+      "leaks": "vazamentos evitados",
+      "click": "clique para instalar"
+    },
+    "news": {
+      "badge": "Eventos",
+      "title_span1": "Últimas",
+      "title_span2": "notícias",
+      "subtitle": "Atualizações e anúncios importantes sobre o funcionamento do Anti Raid Bot",
+      "loading": "Carregando notícias...",
+      "empty": "Nenhuma notícia ainda",
+      "avatar_alt": "Avatar do servidor de suporte"
+    },
+    "cta": {
+      "title": "Proteja seu servidor",
+      "desc": "Adicione o Anti Raid Bot e esqueça os problemas com abusos de moderadores",
+      "btn": "Adicionar bot"
+    }
+  },
+  "first_role": {
+    "badge": "Segurança",
+    "title_span1": "Por que",
+    "title_span2": "o bot tem direitos de administrador?",
+    "card1": "O bot solicita essas permissões para garantir a operação estável e segura do sistema de moderação. Mesmo administradores com direitos totais não devem conseguir desativar unilateralmente os principais mecanismos de segurança - isso é necessário para evitar possíveis destruições ou vazamentos do servidor por aqueles com altos níveis de acesso.",
+    "card2_p1": "Isso é especialmente importante no caso de comandos como",
+    "card2_p2": "que se destinam ao controle mútuo entre moderadores. Para que a função funcione corretamente, o bot deve ser capaz de visualizar, atribuir e remover quaisquer cargos, incluindo aqueles superiores na hierarquia. Isso permite que o sistema responda de maneira confiável a violações, independentemente do nível de privilégios do usuário.",
+    "card3": "Além disso, o bot precisa desses direitos para monitorar tentativas de burlar o sistema - por exemplo, quando um usuário tenta assumir um cargo na lista negra ou alterar configurações que afetam a segurança. Em todos esses casos, o proprietário do servidor é notificado e as ações são revertidas automaticamente se exigido pela política de segurança.",
+    "card4": "Portanto, privilégios elevados para o bot não são um capricho, mas uma medida necessária para manter a ordem, transparência e controle no servidor, mesmo em situações em que um dos administradores possa tentar tirar proveito de sua posição para ganho pessoal.",
+    "card5_p1": "Ao mesmo tempo, o bot",
+    "card5_strong": "não precisa",
+    "card5_p2": "estar acima de outros aplicativos ou bots na hierarquia de cargos. Ele funciona corretamente com cargos e processa eventos sem entrar em conflito com os direitos de outras integrações, o que o torna compatível com qualquer serviço de terceiros no servidor.",
+    "faq": {
+      "title_span1": "Perguntas",
+      "title_span2": "frequentes",
+      "q1": "Criei um cargo, dei a ele direitos de administrador e o atribuí ao bot, além de colocá-lo no nível mais alto, mas ainda não funciona",
+      "a1_p1_p1": "Após adicionar o bot, o Discord cria automaticamente um",
+      "a1_p1_strong1": "cargo de aplicativo",
+      "a1_p1_p2": "chamado",
+      "a1_p1_p3": "Ninguém além do próprio bot pode obter este cargo. É este cargo que precisa ser colocado",
+      "a1_p1_strong2": "acima de todos os cargos",
+      "a1_p1_p4": "nas configurações do servidor.",
+      "a1_li1_strong": "O cargo não pode ser copiado ou transferido",
+      "a1_li1_text": "apenas o próprio bot o possui.",
+      "a1_li2_strong": "Isso elimina problemas de permissão",
+      "a1_li2_text": "durante uma invasão.",
+      "a1_li3_strong": "O bot funcionará da forma mais eficiente possível",
+      "a1_li3_text": "e não poderá ser burlado.",
+      "a1_p2": "Em vez de apenas enviar uma notificação sobre falta de permissões, eliminamos essa vulnerabilidade na fase de configuração!"
+    },
+    "banner": {
+      "title": "Ainda tem dúvidas?",
+      "desc": "Junte-se à nossa comunidade onde você pode obter ajuda, sugerir ideias ou apenas conversar com outros administradores.",
+      "btn": "Entrar no servidor"
+    }
+  },
+  "githubsend": {
+    "header": {
+      "desc": "Receba notificações sobre novos commits em repositórios públicos do GitHub de forma rápida e sem login.",
+      "btn": "Iniciar bot no Telegram"
+    },
+    "features": {
+      "title": "Possibilidades",
+      "li1": "🔔 Notificações instantâneas sobre novos commits",
+      "li2": "🌍 Suporte a idiomas: Russo / Inglês",
+      "li3": "📥 Gerencie assinaturas por meio de botões convenientes",
+      "li4": "⏱ Verificação de atualizações a cada 10 segundos"
+    },
+    "warning": {
+      "title": "Importante!",
+      "desc_p1": "O bot",
+      "desc_strong1": "não requer",
+      "desc_p2": "login no seu perfil do GitHub. Usamos nossos próprios tokens para obter dados públicos.",
+      "desc_strong2": "Nunca envie seus logins, senhas ou tokens de acesso pessoal!"
+    },
+    "get_started": {
+      "title": "Como começar?",
+      "step1_p1": "Vá para o bot no Telegram",
+      "step2_p1": "Clique no botão",
+      "step2_strong": "\"Inscrever-se\"",
+      "step3_p1": "Digite o repositório público no formato:",
+      "step3_format": "proprietário/nome",
+      "step3_p2": "Por exemplo:",
+      "step4": "Pronto! Novos commits serão enviados para você automaticamente."
+    },
+    "footer": {
+      "text": "Acompanhe projetos de código aberto - seguro, conveniente e sem spam desnecessário."
+    }
+  },
+  "notfound": {
+    "badge": "Erro",
+    "title_span1": "Página",
+    "title_span2": "Não Encontrada",
+    "desc": "Parece que você está tentando acessar uma página que não existe. Ela pode ter sido excluída ou movida.",
+    "home_btn": "Voltar para o Início",
+    "discord_btn": "Servidor do Discord",
+    "help_title": "Precisa de ajuda?",
+    "help_desc": "Se você acredita que isso é um erro ou precisa de ajuda com nosso bot, entre em contato conosco pelo nosso servidor do Discord. Nossa equipe de suporte terá prazer em ajudar!"
+  },
+  "policy": {
+    "badge": "Documento",
+    "title_span1": "Política",
+    "title_span2": "Política de Privacidade",
+    "subtitle": "para o bot de Discord Anti Raid Bot",
+    "last_updated_lbl": "Data da última atualização:",
+    "last_updated": "8 de agosto de 2025",
+    "sec1": {
+      "title": "1. Introdução",
+      "desc_p1": "Nós, os desenvolvedores",
+      "desc_p2": "Levamos a sério a proteção dos dados pessoais dos usuários e cumprimos a legislação de proteção de dados, incluindo o Regulamento Geral sobre a Proteção de Dados (GDPR) e outros regulamentos aplicáveis."
+    },
+    "sec2": {
+      "title": "2. Dados coletados",
+      "subtitle": "O bot pode coletar e armazenar temporariamente as seguintes categorias de dados:",
+      "li1": {
+        "title": "Detalhes do servidor Discord:",
+        "desc": "identificador único do servidor (ID), nome do servidor, lista de canais e cargos, configurações básicas do servidor."
+      },
+      "li2": {
+        "title": "Dados do usuário:",
+        "desc": "identificador único do usuário (ID), nome de usuário e tag, informações de cargos, hora de entrada no servidor."
+      },
+      "li3": {
+        "title": "Configurações do bot:",
+        "desc": "funções de proteção ativadas, limites de ações configurados, lista de usuários e cargos confiáveis, histórico de ações suspeitas."
+      },
+      "li4": {
+        "title": "Logs de eventos:",
+        "desc": "informações sobre ações dos usuários que possam representar uma ameaça à segurança do servidor."
+      }
+    },
+    "sec3": {
+      "title": "3. Finalidades do processamento de dados",
+      "subtitle": "Os dados coletados são usados exclusivamente para garantir a funcionalidade do bot:",
+      "li1": {
+        "title": "Proteção do servidor:",
+        "desc": "prevenção de ataques em massa, raids e outras atividades maliciosas."
+      },
+      "li2": {
+        "title": "Monitoramento de atividades:",
+        "desc": "monitoramento de ações suspeitas dos participantes do servidor."
+      },
+      "li3": {
+        "title": "Moderação automática:",
+        "desc": "aplicação de medidas de proteção quando ameaças são detectadas."
+      },
+      "li4": {
+        "title": "Personalização:",
+        "desc": "salvamento das configurações do bot para cada servidor."
+      },
+      "li5": {
+        "title": "Análise:",
+        "desc": "melhoria do desempenho do bot com base nas estatísticas de uso."
+      }
+    },
+    "sec4": {
+      "title": "4. Armazenamento de dados",
+      "desc": "Todos os dados são armazenados de forma criptografada em servidores seguros localizados na União Europeia. Não compartilhamos dados com terceiros sem o consentimento expresso do proprietário do servidor Discord.",
+      "retention": {
+        "title": "Prazo de conservação:",
+        "desc": "os dados são salvos mesmo após a remoção do bot do servidor. O proprietário do servidor pode solicitar a exclusão dos dados a qualquer momento."
+      }
+    },
+    "sec5": {
+      "title": "5. Direitos do usuário",
+      "subtitle": "De acordo com a legislação vigente, você tem o direito de:",
+      "li1": {
+        "title": "Acesso aos dados:",
+        "desc": "solicitar informações sobre quais dados pessoais processamos sobre você."
+      },
+      "li2": {
+        "title": "Retificação de dados:",
+        "desc": "solicitar a correção de dados imprecisos ou incompletos."
+      },
+      "li3": {
+        "title": "Exclusão de dados:",
+        "desc": "solicitar a exclusão dos seus dados pessoais."
+      },
+      "li4": {
+        "title": "Limitação de processamento:",
+        "desc": "solicitar a restrição do processamento dos seus dados."
+      }
+    },
+    "sec6": {
+      "title": "6. Segurança dos dados",
+      "subtitle": "Usamos um conjunto de medidas técnicas e organizacionais para proteger os dados contra acesso não autorizado, alteração, divulgação ou destruição:",
+      "li1": "Criptografia de dados durante a transmissão e o armazenamento",
+      "li2": "Atualizações regulares de software",
+      "li3": "Sistemas de controle de acesso",
+      "li4": "Backup de dados"
+    },
+    "sec7": {
+      "title": "7. Informações de contato",
+      "desc": "Se você tiver alguma dúvida sobre esta política de privacidade ou quiser exercer seus direitos em relação aos seus dados pessoais, entre em contato conosco:",
+      "discord_label": "Servidor de suporte oficial",
+      "discord_btn": "Entrar",
+      "email_label": "Para consultas oficiais",
+      "email_note": "Resposta em até 3 dias úteis"
+    }
+  },
+  "premium_terms": {
+    "badge": "Informações jurídicas",
+    "title_span1": "Terms of Use",
+    "title_span2": "AntiRaidBot Premium",
+    "subtitle": "Estes termos regem a compra, o uso, a limitação e o encerramento da assinatura do AntiRaidBot Premium.",
+    "last_updated_lbl": "Data da última atualização:",
+    "last_updated": "1 de junho de 2026",
+    "sec1": {
+      "title": "1. Disposições gerais",
+      "desc": "O AntiRaidBot Premium é um produto digital adicional para o bot de Discord Anti Raid Bot. Ao pagar ou ativar uma assinatura, o usuário confirma que leu estes termos, os aceita e se compromete a cumprir as regras do Discord, os termos de uso do Anti Raid Bot e os requisitos da administração do projeto."
+    },
+    "sec2": {
+      "title": "2. O que o Premium oferece?",
+      "desc": "Premium oferece recursos avançados do Anti Raid Bot para servidores onde o comprador é o proprietário.",
+      "li1_start": "Comando",
+      "li1_end": "para proteção aprimorada do servidor contra atividades perigosas.",
+      "li2_start": "Comando",
+      "li2_end": "para instalar um avatar e banner separados para o AntiRaidBot no servidor.",
+      "li3_1": "Limites aumentados para listas e menus premium, incluindo",
+      "li3_2": ",",
+      "li3_3": ",",
+      "li3_4": "e",
+      "li4": "Elementos visuais premium, incluindo uma tag de perfil, se essa opção estiver disponível na versão atual do bot.",
+      "li5": "Acesso a canais de suporte premium e processamento prioritário de solicitações dentro das capacidades da equipe do projeto."
+    },
+    "sec3": {
+      "title": "3. Ação da assinatura nos servidores",
+      "li1": "O Premium se aplica a todos os servidores Discord onde o comprador é o proprietário do servidor.",
+      "li2": "A assinatura está vinculada ao comprador e não pode ser vendida, transferida, doada, alugada ou cedida a outra pessoa sem o consentimento da administração do Anti Raid Bot.",
+      "li3": "Se o comprador deixar de ser o proprietário do servidor, os recursos premium nesse servidor poderão ser desativados.",
+      "li4": "O Premium não concede o direito de violar as restrições do Discord, contornar sanções da plataforma ou usar o bot fora de sua finalidade de proteção."
+    },
+    "sec4": {
+      "title": "4. Pagamento e reembolso",
+      "li1": "A assinatura é considerada ativa após a confirmação del pagamento e a concessão técnica do status premium.",
+      "li2": "O Premium é um produto digital disponível imediatamente após a compra e, portanto, não é reembolsável.",
+      "li3": "Uma compra incorreta, falha no uso dos recursos premium, remoção do bot do servidor ou mudanças nos planos do usuário não são motivos para reembolso.",
+      "li4": "Em caso de pagamento contestado, erro técnico ou cobrança dupla, o usuário pode entrar em contato com o suporte. A decisão é tomada pela administração individualmente."
+    },
+    "sec5": {
+      "title": "5. Suspensão ou rescisão do Premium",
+      "desc": "A administração do Anti Raid Bot tem o direito de suspender temporariamente ou rescindir completamente a assinatura premium sem reembolso se o usuário ou servidor violar estes termos ou criar um risco para o funcionamento do bot.",
+      "li1": "Violação dos Termos de Serviço do Discord, Diretrizes da Comunidade do Discord ou regras aplicáveis da plataforma.",
+      "li2": "Uso do bot para ações maliciosas, raids, spam, assédio a usuários, contorno de bloqueios ou outros abusos.",
+      "li3": "Tentativas de interromper a operação de um bot, API, site, banco de dados, sistema de verificação premium ou infraestrutura do projeto.",
+      "li4": "Upload de conteúdo através de recursos premium que seja proibido, ofensivo, ilegal, NSFW, extremista ou outro conteúdo que possa violar as regras do Discord ou a lei aplicável.",
+      "li5": "Transferência de acesso à assinatura para terceiros, revenda do status premium ou tentativa de usar a assinatura em nome de outro usuário.",
+      "li6": "Ações que possam prejudicar a reputação do Anti Raid Bot, interferir no funcionamento estável do bot ou criar riscos para outros servidores."
+    },
+    "sec6": {
+      "title": "6. Limitação de responsabilidade",
+      "desc": "Os recursos premium são fornecidos \"como estão\". A equipe do Anti Raid Bot se esforça para manter a operação estável do serviço, mas não garante a ausência de falhas temporárias, limitações da API do Discord, trabalhos de manutenção, atrasos na concessão ou alterações nas funcionalidades. O usuário é o único responsável pelas configurações do servidor, permissões concedidas ao bot e pelas consequências do uso dos comandos."
+    },
+    "sec7": {
+      "title": "7. Alterações nas condições e funcionalidades",
+      "desc": "A administração pode alterar a composição das funções premium, o procedimento de emissão de uma assinatura, o custo, os métodos de pagamento e estes termos. A versão atual dos termos é publicada nesta página. O uso continuado do AntiRaidBot Premium após a alteração dos termos significa a concordância do usuário com a versão atualizada."
+    },
+    "sec8": {
+      "title": "8. Suporte e solicitações",
+      "desc": "Para dúvidas sobre assinaturas premium, situações controversas, erros técnicos e acesso a funções, o usuário pode entrar em contato com o suporte do Anti Raid Bot.",
+      "discord_btn": "Servidor de Suporte",
+      "telegram_btn": "Telegram",
+      "premium_btn": "Página Premium"
+    }
+  },
+  "redirects": {
+    "discord": "Redirecionando para o servidor de suporte do Discord...",
+    "invite": "Redirecionando para a página de adição do bot..."
+  },
+  "status": {
+    "charts": {
+      "loading": "Carregando histórico de métricas...",
+      "title": "Histórico de métricas",
+      "desc": "Os dados são armazenados no servidor e atualizados em um ciclo geral a cada 30 segundos.",
+      "servers": {
+        "title": "Total de servidores",
+        "desc": "Número de servidores por período"
+      },
+      "users": {
+        "title": "Usuários",
+        "desc": "Cobertura total de usuários"
+      },
+      "ping": {
+        "title": "Ping médio",
+        "desc": "Latência média por shards"
+      }
+    },
+    "duration": {
+      "d": "d",
+      "h": "h",
+      "m": "m",
+      "s": "s"
+    },
+    "age": {
+      "seconds_ago": "seg. atrás",
+      "minutes_ago": "min. atrás",
+      "hours_ago": "horas atrás",
+      "days_ago": "dias atrás"
+    },
+    "notice": {
+      "stale": "Não há dados novos para o período selecionado; as últimas estatísticas salvas são mostradas.",
+      "empty": "O histórico para o período selecionado ainda está vazio.",
+      "error": "Falha ao carregar o histórico de métricas."
+    },
+    "unit": {
+      "ms": "ms"
+    },
+    "period": {
+      "1h": "1 hora",
+      "6h": "6 horas",
+      "24h": "24 horas",
+      "1w": "1 semana",
+      "1m": "1 mês"
+    },
+    "loading": "Carregando...",
+    "all_ok": "Todos os sistemas operando",
+    "partial": "Alguns shards estão indisponíveis",
+    "no_conn": "Sem informações de conexão",
+    "title_span1": "Status",
+    "subtitle": "Estatísticas atuais de servidores, usuários, shards, latência, uptime e versão.",
+    "last_update": "Última atualização",
+    "autoupdate": "Atualização automática",
+    "secs": "seg.",
+    "error_load": "Falha ao carregar estatísticas:",
+    "metrics": {
+      "servers": "Servidores",
+      "users": "Usuários",
+      "avg_ping": "Ping médio",
+      "shards": "Shards",
+      "uptime": "Uptime",
+      "version": "Versão",
+      "version_desc": "Versão atual do bot em execução",
+      "api_time": "Hora dos dados da API",
+      "actions": "Ações processadas",
+      "actions_24h": "em 24h"
+    },
+    "secs_desc": "segundos",
+    "shards": {
+      "title": "Shards",
+      "desc": "Status, ping e distribuição de servidores para cada shard.",
+      "conn_stats": "{connected}/{total} conectados",
+      "loading_data": "Carregando dados dos shards...",
+      "no_data": "Sem dados sobre shards.",
+      "status": {
+        "connected": "Conectado",
+        "unknown": "Desconhecido"
+      },
+      "shard_label": "Shard",
+      "shard_id_desc": "ID do Shard",
+      "guilds_share": "Compartilhamento de servidores"
+    }
+  },
+  "terms": {
+    "badge": "Documento",
+    "title_span1": "Termos",
+    "title_span2": "de Uso",
+    "subtitle": "para o bot de Discord Anti Raid Bot",
+    "last_updated_lbl": "Data da última atualização:",
+    "last_updated": "8 de agosto de 2025",
+    "sec1": {
+      "title": "1. Concordância com os termos e condições",
+      "desc_p1": "Ao usar",
+      "desc_p2": "você concorda incondicionalmente com estes Termos de Uso. Se você não concorda com qualquer disposição destes termos, pare de usar o bot e remova-o dos seus servidores Discord."
+    },
+    "sec2": {
+      "title": "2. Prestação de serviços",
+      "desc": "O Anti Raid Bot é fornecido \"como está\". Envidamos todos os esforços para garantir o funcionamento estável do bot e proteger seu servidor, mas não garantimos 100% de proteção contra todos os tipos possíveis de ataques e abusos."
+    },
+    "sec3": {
+      "title": "3. Limitações de uso",
+      "subtitle": "É estritamente proibido aos usuários:",
+      "li1": "Usar o bot para violar as regras da comunidade do Discord ou a legislação aplicável.",
+      "li2": "Tentar contornar os mecanismos de defesa do bot ou interromper seu desempenho.",
+      "li3": "Usar bugs do bot para fins egoístas ou maliciosos.",
+      "li4": "Copiar ou distribuir o código do bot sem a permissão por escrito do autor."
+    },
+    "sec4": {
+      "title": "4. Isenção de responsabilidade",
+      "desc": "Os desenvolvedores do bot não são responsáveis por quaisquer danos (diretos ou indiretos) causados ao seu servidor, participantes ou seus dados pessoais como resultado do uso ou da incapacidade de usar o Anti Raid Bot, incluindo bloqueios acidentais de participantes, exclusão de canais ou cargos devido à configuração incorreta de limites."
+    },
+    "sec5": {
+      "title": "5. Alteração das condições",
+      "desc": "Reservamo-nos o direito de alterar estes Termos a qualquer momento. As alterações entram em vigor a partir do momento de sua publicação. O uso continuado do bot após a alteração dos termos significa sua concordância com as novas regras."
+    }
+  },
+  "protection_embed": {
+    "title": "Painel de Controle de Proteção",
+    "desc_line1": "Gerenciar módulos de proteção para AntiRaidBot - Pesns #3.",
+    "desc_line2": "Use os botões interativos abaixo para configurar a segurança instantaneamente.",
+    "antiraid_module": "Módulo Anti-Raid",
+    "protection_status": "Status de proteção:",
+    "status_enabled": "Ativado",
+    "status_disabled": "Desativado",
+    "trusted_users": "Usuários de confiança",
+    "total_in_list": "Total na lista:",
+    "users_count": "0",
+    "users_label": "usuários",
+    "daily_limits": "Limites diários atuais",
+    "role_actions": "Ações de cargo:",
+    "channel_actions": "Ações de canal:",
+    "per_day": "por dia",
+    "btn_enable": "Ativar proteção",
+    "btn_disable": "Desativar proteção",
+    "btn_limits": "Limites de ação",
+    "btn_trusted": "Usuários de confiança",
+    "btn_aban": "Configurações /aban",
+    "btn_roleblack": "Lista negra de cargos",
+    "btn_gban": "Configurações /gban",
+    "ephemeral_notice": "Apenas você pode ver esta mensagem • ",
+    "ephemeral_dismiss": "Clique aqui para dispensar",
+    "dismissed_message": "Mensagem ocultada.",
+    "restore_message": "Restaurar",
+    "desc_prefix": "Gerencie módulos de proteção para o servidor"
+  },
+  "raid_embed": {
+    "title": "Invasão (Raid) detectada!",
+    "user_prefix": "O usuário",
+    "violated_text": "violou os limites de segurança no seu servidor",
+    "details_header": "Detalhes do Incidente:",
+    "offender_lbl": "Infrator:",
+    "copy_id": "Copiar ID:",
+    "action_type": "Tipo de ação:",
+    "action_channels": "canais",
+    "actions_done": "Executado:",
+    "actions_suffix": "ações",
+    "limit_lbl": "Limite definido:",
+    "per_day": "por dia",
+    "measures_header": "Ação tomada:",
+    "measures_desc": "Todos os cargos do infrator foram removidos automaticamente para proteger o servidor.",
+    "time_lbl": "Hora do evento:",
+    "time_value": "domingo, 31 de maio de 2026 às 21:11"
+  },
+  "gsync_embed": {
+    "title": "Rede Global de Servidores",
+    "main_desc_prefix": "Gerencie sua rede pessoal de servidores para banimentos globais (GBan) em",
+    "system_desc_title": "Descrição do sistema",
+    "desc_bullet1": "A vinculação permite sincronizar banimentos globais em todos os seus servidores.",
+    "desc_bullet2_p1": "Todas as ações sob",
+    "desc_bullet2_p2": "serão aplicadas automaticamente a cada servidor desta lista.",
+    "server_status_title": "Status deste servidor:",
+    "status_linked": "Vinculado à sua rede",
+    "status_unlinked": "Não vinculado à rede",
+    "connected_servers_title": "Servidores conectados (3 de 20):",
+    "select_placeholder": "Selecione uma ação...",
+    "action_unlink": "Desvincular servidor atual",
+    "action_copy_key": "Copiar chave da rede"
+  },
+  "roleblack_embed": {
+    "title": "Lista Negra de Cargos",
+    "main_desc_prefix": "Gerencie cargos proibidos de serem concedidos a membros de",
+    "limits_title": "Limites da lista negra",
+    "premium_status": "Status Premium:",
+    "active": "Ativo",
+    "inactive": "Inativo",
+    "roles_limit": "Limite de cargos:",
+    "of": "de",
+    "blacklisted_roles_title": "Cargos na lista negra",
+    "add_placeholder": "Selecione cargos para adicionar à lista negra...",
+    "remove_placeholder": "Selecione um cargo para remover da lista negra..."
+  },
+  "oembed": {
+    "author": "Anti Raid Bot v2",
+    "provider": "Anti Raid Bot v2 • Proteção de servidores"
+  },
+  "discord_embed": {
+    "header_title": "Anti Raid Bot",
+    "header_subtitle": "Proteção autônoma de servidores Discord contra raids e destruição",
+    "open_button": "Abrir",
+    "add_bot_button": "Adicionar bot",
+    "support_button": "Servidor de suporte",
+    "docs_button": "Documentação",
+    "banner_alt": "Anti Raid Bot — Proteção de servidores Discord"
+  }
+}
