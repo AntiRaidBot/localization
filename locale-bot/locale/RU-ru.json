@@ -311,6 +311,7 @@
   "general.buttons.return_bot": "Вернуть",
   "general.buttons.add_bot": "Добавить бота",
   "general.buttons.website": "Сайт",
+  "general.buttons.dashboard": "Панель управления",
   "general.buttons.support": "Поддержка",
   "general.buttons.subscribe": "Оформить подписку",
   "general.leave.owner_fallback": "уважаемый пользователь",

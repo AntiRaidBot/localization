@@ -311,6 +311,7 @@
   "general.buttons.return_bot": "Return",
   "general.buttons.add_bot": "Add bot",
   "general.buttons.website": "Website",
+  "general.buttons.dashboard": "Dashboard",
   "general.buttons.support": "Support",
   "general.buttons.subscribe": "Subscribe",
   "general.leave.owner_fallback": "dear user",

@@ -311,6 +311,7 @@
   "general.buttons.return_bot": "Voltar",
   "general.buttons.add_bot": "Adicionar bot",
   "general.buttons.website": "Site",
+  "general.buttons.dashboard": "Painel de controle",
   "general.buttons.support": "Suporte",
   "general.buttons.subscribe": "Inscrever-se",
   "general.leave.owner_fallback": "prezado usuário",

@@ -311,6 +311,7 @@
   "general.buttons.return_bot": "Devolver",
   "general.buttons.add_bot": "Agregar robot",
   "general.buttons.website": "Sitio web",
+  "general.buttons.dashboard": "Panel de control",
   "general.buttons.support": "Apoyo",
   "general.buttons.subscribe": "Suscribir",
   "general.leave.owner_fallback": "querido usuario",
