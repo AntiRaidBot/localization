@@ -488,6 +488,7 @@
   "protection.trusted.skip_not_on_server": "L'utilisateur n'est pas sur le serveur",
   "protection.trusted.skip_owner": "Le propriétaire du serveur a déjà un accès complet",
   "protection.trusted.skip_bot": "Vous ne pouvez pas ajouter AntiRaidBot lui-même",
+  "protection.trusted.skip_botlist": "Un bot de BotList ne peut pas être ajouté à De confiance ni à De confiance+",
   "protection.trusted.skip_already": "Déjà dans la liste",
   "protection.trusted.added_title": "Ajouté comme personne de confiance",
   "protection.trusted.skipped_title": "Ignoré",

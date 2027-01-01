@@ -488,6 +488,7 @@
   "protection.trusted.skip_not_on_server": "Пользователя нет на сервере",
   "protection.trusted.skip_owner": "Владелец сервера и так имеет полный доступ",
   "protection.trusted.skip_bot": "Нельзя добавить самого AntiRaidBot",
+  "protection.trusted.skip_botlist": "Бота из BotList нельзя добавить в доверенные или доверенные+",
   "protection.trusted.skip_already": "Уже в списке",
   "protection.trusted.added_title": "Добавлены в доверенные",
   "protection.trusted.skipped_title": "Пропущено",

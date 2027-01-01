@@ -488,6 +488,7 @@
   "protection.trusted.skip_not_on_server": "Kullanıcı sunucuda değil",
   "protection.trusted.skip_owner": "Sunucu sahibi zaten tam yetkili",
   "protection.trusted.skip_bot": "AntiRaidBot'un kendisini ekleyemezsiniz",
+  "protection.trusted.skip_botlist": "BotList’teki bir bot Güvenilir veya Güvenilir+ listesine eklenemez",
   "protection.trusted.skip_already": "Zaten listede",
   "protection.trusted.added_title": "Güvenilir olarak eklendi",
   "protection.trusted.skipped_title": "Atlananlar",
