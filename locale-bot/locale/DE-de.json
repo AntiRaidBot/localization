@@ -764,7 +764,7 @@
   "events.commands.button_outdated.desc": "Die Menüsitzung ist abgelaufen oder der Bot wurde neu gestartet.\nBitte rufen Sie den erforderlichen Befehl erneut auf, um ein neues Menü zu öffnen.",
   "events.commands.button_outdated.report": "Wenn dies zu häufig vorkommt, [lassen Sie es uns bitte wissen!](https://discord.com/invite/t6d8u8JBuy)",
   "events.owner_transfer.new_owner_title": "Sie wurden zum Serverbesitzer",
-  "events.owner_transfer.new_owner_desc": "Der Serverbesitz von **{guild_name}** wurde auf Sie übertragen.",
+  "events.owner_transfer.new_owner_desc": "Der Serverbesitz von **{guild_name}** wurde auf Sie übertragen. Die Listen Trusted und Trusted+ bleiben erhalten. Prüfen Sie sie und entfernen Sie Personen, denen Sie nicht vertrauen.",
   "events.owner_transfer.old_owner_title": "Sie haben den Serverbesitz übertragen",
   "events.owner_transfer.old_owner_desc": "Sie sind nicht mehr der Besitzer des Servers **{guild_name}**.",
   "events.freeze_mode.webhook_deleted_title": "Webhook gelöscht!",

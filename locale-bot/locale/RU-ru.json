@@ -764,7 +764,7 @@
   "events.commands.button_outdated.desc": "Время действия меню истекло или бот был перезагружен.\nПожалуйста, вызовите нужную команду ещё раз, чтобы открыть актуальное меню.",
   "events.commands.button_outdated.report": "Если это появляется слишком часто пожалуйста [сообщите нам!](https://discord.com/invite/t6d8u8JBuy)",
   "events.owner_transfer.new_owner_title": "Вы стали владельцем сервера",
-  "events.owner_transfer.new_owner_desc": "Права владельца сервера **{guild_name}** были переданы вам.",
+  "events.owner_transfer.new_owner_desc": "Права владельца сервера **{guild_name}** были переданы вам. Списки Trusted и Trusted+ сохранены. Проверьте их и удалите участников, которым вы не доверяете.",
   "events.owner_transfer.old_owner_title": "Вы передали права владельца",
   "events.owner_transfer.old_owner_desc": "Вы больше не являетесь владельцем сервера **{guild_name}**.",
   "events.freeze_mode.webhook_deleted_title": "Вебхук удалён!",

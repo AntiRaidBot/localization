@@ -764,7 +764,7 @@
   "events.commands.button_outdated.desc": "A sessão do menu expirou ou o bot foi reiniciado.\nPor favor, execute o comando novamente para abrir um menu recente.",
   "events.commands.button_outdated.report": "Se isso acontecer com muita frequência, [avise-nos!](https://discord.com/invite/t6d8u8JBuy)",
   "events.owner_transfer.new_owner_title": "Você se tornou o proprietário do servidor",
-  "events.owner_transfer.new_owner_desc": "A posse do servidor **{guild_name}** foi transferida para você.",
+  "events.owner_transfer.new_owner_desc": "A posse do servidor **{guild_name}** foi transferida para você. As listas Trusted e Trusted+ foram mantidas. Revise-as e remova quem você não considera confiável.",
   "events.owner_transfer.old_owner_title": "Você transferiu a posse do servidor",
   "events.owner_transfer.old_owner_desc": "Você não é mais o proprietário do servidor **{guild_name}**.",
   "events.freeze_mode.webhook_deleted_title": "Webhook excluído!",

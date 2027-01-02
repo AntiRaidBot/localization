@@ -764,7 +764,7 @@
   "events.commands.button_outdated.desc": "The menu session has expired or the bot was restarted.\nPlease invoke the required command again to open a fresh menu.",
   "events.commands.button_outdated.report": "If this happens too frequently please [let us know!](https://discord.com/invite/t6d8u8JBuy)",
   "events.owner_transfer.new_owner_title": "You became the server owner",
-  "events.owner_transfer.new_owner_desc": "Server ownership of **{guild_name}** has been transferred to you.",
+  "events.owner_transfer.new_owner_desc": "Server ownership of **{guild_name}** has been transferred to you. The Trusted and Trusted+ lists are retained. Review them and remove anyone you do not trust.",
   "events.owner_transfer.old_owner_title": "You transferred server ownership",
   "events.owner_transfer.old_owner_desc": "You are no longer the owner of server **{guild_name}**.",
   "events.freeze_mode.webhook_deleted_title": "Webhook deleted!",

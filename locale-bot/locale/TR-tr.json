@@ -764,7 +764,7 @@
   "events.commands.button_outdated.desc": "Menünün süresi doldu veya bot yeniden başlatıldı.\nYeni bir menü açmak için komutu tekrar çalıştırın.",
   "events.commands.button_outdated.report": "Bu sık sık oluyorsa lütfen [bize bildirin!](https://discord.com/invite/t6d8u8JBuy)",
   "events.owner_transfer.new_owner_title": "Sunucu sahibi oldunuz",
-  "events.owner_transfer.new_owner_desc": "**{guild_name}** sunucusunun sahipliği size devredildi.",
+  "events.owner_transfer.new_owner_desc": "**{guild_name}** sunucusunun sahipliği size devredildi. Trusted ve Trusted+ listeleri korunur. Listeleri inceleyip güvenmediğiniz kişileri kaldırın.",
   "events.owner_transfer.old_owner_title": "Sunucu sahipliğini devrettiniz",
   "events.owner_transfer.old_owner_desc": "Artık **{guild_name}** sunucusunun sahibi değilsiniz.",
   "events.freeze_mode.webhook_deleted_title": "Webhook silindi!",
